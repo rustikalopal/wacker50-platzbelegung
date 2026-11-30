@@ -2,7 +2,6 @@
   "version": 2,
   "config": {
     "vereinsname": "TSV Wacker 50 Neutraubling",
-    "testbetrieb": true,
     "plaetze": [
       {
         "id": "p1",
@@ -67,9 +66,22 @@
       "U7 · G3",
       "Ballschule",
       "Gast / Fremdvergabe"
-    ]
+    ],
+    "testbetrieb": true
   },
   "buchungen": [],
   "serien": [],
-  "sperren": []
+  "sperren": [],
+  "zugangLeitung": {
+    "salz": "y++TVnCNfJtvTZJ2643jdA==",
+    "iv": "ZIg7BLggRF5WkRuV",
+    "blob": "vpEYofFBCs/2JF7rl46/olZndjXvHSnRHLLzh1ztiA/H0M9Flk/eia37pdQe5/xncVs4LYWZO7vXnk894ZVnWtfnjSvf0O7BGJdFNetjwDGuz+pinraY8/j68zN5X3EkASTZiOQrurxEPSsGk5euz2uVDodN4ES5klz3pwvP2Vt29xuN/TMlUZNox5a7fz9Ru18DyPZsBugn01V+GC5H4mvZJo+mbWFtg6i3rRM9EIMRTdylkOAgjNq2YtDQa6bRCp6sjWQsmaAtKbrdQsYAIV4Ct8WOK6ai7RKGE4vHhcYO3ublpgVJbary6PPHzj74DAQqZzcZsDAux5afZUuKFseqizmjzTqTMNIir8UUNUSaI0gf",
+    "iterationen": 310000
+  },
+  "zugang": {
+    "salz": "G7+Cn9UUEwozqaMjGf42vg==",
+    "iv": "4aUk3QSQTuhxiEnj",
+    "blob": "qw+7MtneQyoqLwyhrS7C+FMyWKTGqayXW/G1WKNZ+F+0g6ea4Y2pu0yGEmNkiAe2C7qg9DCgnEWROVlpyt8wMjjn2dK4D+E8drgEqpBex9xY78advCFjzUElOmiqNOKzjz1pnKcKCo/DAH5Q4RJfvqWEI/GeqICICw==",
+    "iterationen": 310000
+  }
 }
