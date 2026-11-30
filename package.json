@@ -1,0 +1,8 @@
+{
+  "name": "wacker50-platzbelegung",
+  "private": true,
+  "description": "Platzbelegung TSV Wacker 50 Neutraubling – statische Web-App ohne Build-Schritt. Tests: npm test",
+  "scripts": {
+    "test": "node --check app.js && node --check logik.js && node --test"
+  }
+}

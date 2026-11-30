@@ -1,0 +1,75 @@
+{
+  "version": 2,
+  "config": {
+    "vereinsname": "TSV Wacker 50 Neutraubling",
+    "testbetrieb": true,
+    "plaetze": [
+      {
+        "id": "p1",
+        "name": "Stadion"
+      },
+      {
+        "id": "p2",
+        "name": "Platz 2"
+      },
+      {
+        "id": "p3",
+        "name": "Platz 3"
+      },
+      {
+        "id": "p4",
+        "name": "Platz 4"
+      },
+      {
+        "id": "p5",
+        "name": "Platz 1",
+        "klein": true
+      }
+    ],
+    "kabinen": [
+      "Heim 1",
+      "Heim 2",
+      "Heim 3",
+      "Gast 1",
+      "Gast 2",
+      "Gast 3",
+      "Schiedsrichter"
+    ],
+    "mannschaften": [
+      "1. Mannschaft",
+      "2. Mannschaft",
+      "Frauen (SG)",
+      "U17 · B1",
+      "U17 · B2",
+      "U15 · C1",
+      "U15 · C2",
+      "U15 · C3",
+      "U15 · C4",
+      "U13 · D1",
+      "U12 · D2",
+      "U13 · D3",
+      "U13 · D4",
+      "U11 · E1",
+      "U11 · E2",
+      "U11 · E3",
+      "U11 · E4",
+      "U11 · E5",
+      "U11 · E6",
+      "U11 · E7",
+      "U9 · F1",
+      "U9 · F2",
+      "U9 · F3",
+      "U9 · F4",
+      "U9 · F5",
+      "U9 · F6",
+      "U7 · G1",
+      "U7 · G2",
+      "U7 · G3",
+      "Ballschule",
+      "Gast / Fremdvergabe"
+    ]
+  },
+  "buchungen": [],
+  "serien": [],
+  "sperren": []
+}
