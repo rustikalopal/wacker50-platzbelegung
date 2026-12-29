@@ -73,9 +73,9 @@
   "serien": [],
   "sperren": [],
   "zugangLeitung": {
-    "salz": "d8AnxHMGXDUMCvrawXKSwQ==",
-    "iv": "Mg2KN+xtwz7G+OXt",
-    "blob": "hdwuFfsHeP3Gtmfil/Gd8HDUpcdzOzU4Q1ncyF3vbiu6YEfJhHqgGzzOqrt1fISOj0ryWuAIfJMfLZ0ERnfDSmDxTEHnq1izu/Zd8zjbHrZ+FjqYql5bFOeC7tJ/KKJkkD4L5eRwFAB5SqrGeuHDMIbkfyOhfEL8/OsL7I2BixGkxV4FB+fTdoSS/8U269PCWX/QGd640sbhUD0srLQacsSqeTBRaZCvxlovWvjYbS8D6y6VYQcJsuMkKwjqPCm0EWW5voGWwa0DFNhMyF2hAHdOcXRoinoVjdUCv2/CO89Tjq4orv7RV4IWgprErvYj6pcIQ2idZrL46kqc9UyBhqrwibHqzvzF4ze7Bcez",
+    "salz": "H8JTnymtyg3hB3o1C/I9Nw==",
+    "iv": "bV50xg/4dmWeJXz+",
+    "blob": "IZFewweuT26FI1fWLBQxSmTv4EbbJEXkFtw8tLkjOLmI3QOX+svPNfgUn3Jnw5DJDKB15xETMQFEPOeQP+4g6HGy8iF387NtrxrADXWV8rboETowi1UEYtERpa5WR3ZpxW3TCnKmI2Cxj1zr2yAmYBKNpbidzAYMfqj3JHyn4IgN43ETeaaHANIQ0v7Kk2NMhbH6IEcZk28IW4m0UC3OeXyDIO5HzxYRLFR32MW9V+0mlhL/gICuZev7hxYWTcGB13VLMjmTavHIby78rGI456rqlJXPOXY0ESo7wlnTrwfIZI/MRUnREoVt69GUK2S1z8Qh6J5w07tJdFZ8l51t0VVPwThkcEPASNthFgeG",
     "iterationen": 310000
   },
   "zugang": {
